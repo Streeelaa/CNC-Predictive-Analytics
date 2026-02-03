@@ -31,11 +31,18 @@
 ##  Структура проекта
 * `ML_predict_processing.ipynb` — основной ноутбук с полным циклом (анализ, очистка, моделирование).
 * `freza.csv` — датасет с производственными показателями.
-* `.gitignore` — настроен на игнорирование системного мусора Jupyter.
 
 ---
 
 ##  Как запустить
 1. Склонируйте репозиторий:
    ```bash
-   git clone [https://github.com/Streeelaa/CNC-Predictive-Analytics.git](https://github.com/Streeelaa/CNC-Predictive-Analytics.git)
+   git clone [https://github.com/Streeelaa/CNC-Predictive-Analytics.git]
+
+2. Установите библиотеки:
+   ```bash
+   pip install pandas scikit-learn matplotlib seaborn jupyter
+
+3. Откройте проект:
+   ```Bash
+   jupyter notebook ML_predict_processing.ipynb
