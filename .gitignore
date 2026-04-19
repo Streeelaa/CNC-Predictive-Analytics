@@ -1,4 +1,26 @@
-.ipynb_checkpoints
+# Python
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit and local settings
+.streamlit/
+
+# Training artifacts
+catboost_info/
+*.pkl
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
 .vscode/
